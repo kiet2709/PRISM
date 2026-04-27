@@ -1,0 +1,7 @@
+# outputs
+runs_mobilenet_v2/
+checkpoints_mobilenet_v2/
+
+# python cache
+__pycache__/
+*.pyc
